@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Texas State Website | Contact Form</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="page">
+
+    <header class="site-header">
+        <div class="banner">
+            <img src="images/texas_banner.jpg" alt="Texas banner image" />
+            <h1 class="banner-title">Contact Form</h1>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+            <li><a target="_blank" href="index.html">Home</a></li>
+            <li><a target="_blank" href="capital.html">Capital: Austin</a></li>
+            <li><a target="_blank" href="houston.html">Houston</a></li>
+            <li><a target="_blank" href="sanantonio.html">San Antonio</a></li>
+            <li><a target="_blank" class="active" href="form.html">Contact Form</a></li>
+        </ul>
+    </nav>
+
+    <main class="content-grid">
+
+        <aside class="sidebar">
+            <h2>Form Steps</h2>
+            <ol class="stats">
+                <li>Enter your name and email.</li>
+                <li>Confirm your email address.</li>
+                <li>Write your question in the text area.</li>
+            </ol>
+        </aside>
+
+        <section class="main-section">
+            <h2>Ask a Question</h2>
+
+            <form id="contactForm" action="#" method="post">
+                <p>
+                    <label for="firstName">First Name</label><br />
+                    <input type="text" id="firstName" name="firstName" required />
+                </p>
+
+                <p>
+                    <label for="lastName">Last Name</label><br />
+                    <input type="text" id="lastName" name="lastName" required />
+                </p>
+
+                <p>
+                    <label for="email">Email Address</label><br />
+                    <input type="email" id="email" name="email" required />
+                </p>
+
+                <p>
+                    <label for="confirmEmail">Confirm Email Address</label><br />
+                    <input type="email" id="confirmEmail" name="confirmEmail" required />
+                </p>
+
+                <p>
+                    <label for="question">Your Question</label><br />
+                    <textarea id="question" name="question" rows="6" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit</button>
+                </p>
+            </form>
+        </section>
+
+        <footer class="content-footer">
+            <p>&copy; 2026 Texas State Website Project</p>
+        </footer>
+
+    </main>
+</body>
+
+<script src="js/form.js"></script>
+
+</html>
